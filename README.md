@@ -1,6 +1,6 @@
 👋 Hi, I’m **Roshan Vardhan Challa** (@roshu4379)
 
-💻 I’m passionate about **Machine Learning**, **Java**, **Web Development**, **App Development**, **Augmented Reality**, and **Blockchain**.  
+💻 I’m passionate about **Machine Learning**, **Python**, **Web Development**, **App Development** and **Augmented Reality**.  
 🎓 Currently pursuing my **Master’s in Computer Science – Big Data and Artificial Intelligence** at **SRH University, Leipzig Campus, Germany**.  
 🎓 Completed **B.Tech in Computer Science** from **Amrita University, Chennai Campus (Vengal, India)**.  
 
