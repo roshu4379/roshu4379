@@ -13,7 +13,7 @@
 - Mobile (Germany): +49 15510 867023  
 - LinkedIn: *linkedin.com/in/roshan-vardhan-challa-bb3330235*  
 
-⚡ **Fun fact:** I enjoy combining creativity with code — whether it’s designing interactive apps, training AI models, or exploring futuristic tech like AR & Blockchain.
+⚡ **Fun fact:** I enjoy combining creativity with code, whether it's building smart apps, training AI models, or turning ideas into something useful.
 
 <!---
 roshu4379/roshu4379 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
